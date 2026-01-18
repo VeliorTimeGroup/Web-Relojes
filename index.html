@@ -1,0 +1,1055 @@
+#   
+<!DOCTYPE html>  
+<html lang="es">  
+<head>  
+  <meta charset="utf-8" />  
+  <meta name="viewport" content="width=device-width, initial-scale=1" />  
+  <title>Verde & Oro Watches — Distribución B2B</title>  
+  <meta name="description" content="Distribución B2B de relojes premium para relojerías. Stock, margen y entrega rápida. Elegancia en verde oscuro, blanco y dorado." />  
+  
+  <!-- Fonts -->  
+  <link rel="preconnect" href="https://fonts.googleapis.com">  
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>  
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">  
+  
+  <style>  
+    :root{  
+      --bg: #07130F;           /* verde casi negro */  
+      --bg2:#0A1A14;           /* verde profundo */  
+      --card:#0C2018;          /* panel */  
+      --text:#F7F7F2;          /* blanco cálido */  
+      --muted: rgba(247,247,242,.72);  
+      --gold:#D8B86A;          /* dorado sobrio */  
+      --gold2:#B8943E;  
+      --line: rgba(216,184,106,.22);  
+      --shadow: 0 24px 60px rgba(0,0,0,.45);  
+      --radius: 18px;  
+      --radius2: 26px;  
+      --max: 1160px;  
+    }  
+  
+    *{ box-sizing:border-box; }  
+    html,body{ height:100%; }  
+    body{  
+      margin:0;  
+      color:var(--text);  
+      background:  
+        radial-gradient(900px 600px at 10% 5%, rgba(216,184,106,.10), transparent 60%),  
+        radial-gradient(900px 600px at 85% 15%, rgba(216,184,106,.08), transparent 55%),  
+        linear-gradient(180deg, var(--bg) 0%, #050D0A 60%, #040A08 100%);  
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;  
+      letter-spacing: 0.2px;  
+      overflow-x:hidden;  
+    }  
+  
+    a{ color:inherit; text-decoration:none; }  
+    .container{ width:min(var(--max), calc(100% - 40px)); margin:0 auto; }  
+  
+    /* Top announcement */  
+    .topbar{  
+      position:relative;  
+      border-bottom:1px solid rgba(255,255,255,.06);  
+      background: linear-gradient(90deg, rgba(216,184,106,.12), rgba(216,184,106,.03), rgba(216,184,106,.12));  
+    }  
+    .topbar .inner{  
+      display:flex; gap:10px; align-items:center; justify-content:center;  
+      padding:10px 0;  
+      color:rgba(247,247,242,.9);  
+      font-size:13px;  
+    }  
+    .dot{  
+      width:6px; height:6px; border-radius:99px;  
+      background: var(--gold);  
+      box-shadow: 0 0 0 6px rgba(216,184,106,.14);  
+    }  
+  
+    /* Header */  
+    header{  
+      position:sticky; top:0; z-index:50;  
+      backdrop-filter: blur(10px);  
+      background: rgba(7,19,15,.55);  
+      border-bottom:1px solid rgba(255,255,255,.06);  
+    }  
+    .nav{  
+      display:flex; align-items:center; justify-content:space-between;  
+      padding:16px 0;  
+    }  
+    .brand{  
+      display:flex; align-items:center; gap:12px;  
+    }  
+    .mark{  
+      width:42px; height:42px; border-radius:14px;  
+      background:  
+        radial-gradient(18px 18px at 30% 30%, rgba(216,184,106,.55), transparent 60%),  
+        linear-gradient(180deg, rgba(216,184,106,.35), rgba(216,184,106,.08));  
+      border:1px solid rgba(216,184,106,.35);  
+      box-shadow: 0 10px 24px rgba(0,0,0,.35);  
+      display:grid; place-items:center;  
+    }  
+    .mark svg{ width:22px; height:22px; opacity:.95; }  
+    .brand .name{  
+      line-height:1.05;  
+    }  
+    .brand .name strong{  
+      font-family: "Cormorant Garamond", serif;  
+      font-weight:700;  
+      font-size:18px;  
+      letter-spacing:.6px;  
+    }  
+    .brand .name span{  
+      display:block;  
+      font-size:12px;  
+      color:var(--muted);  
+      letter-spacing: .8px;  
+      text-transform: uppercase;  
+      margin-top:2px;  
+    }  
+  
+    .links{  
+      display:flex; align-items:center; gap:18px;  
+      font-size:14px;  
+      color:rgba(247,247,242,.86);  
+    }  
+    .links a{  
+      padding:10px 10px;  
+      border-radius: 12px;  
+      transition: .2s ease;  
+    }  
+    .links a:hover{  
+      background: rgba(216,184,106,.10);  
+      color: rgba(247,247,242,.98);  
+    }  
+  
+    .actions{  
+      display:flex; gap:10px; align-items:center;  
+    }  
+    .btn{  
+      display:inline-flex; align-items:center; justify-content:center;  
+      gap:10px;  
+      padding:12px 14px;  
+      border-radius:14px;  
+      border:1px solid rgba(255,255,255,.10);  
+      background: rgba(255,255,255,.04);  
+      color: rgba(247,247,242,.92);  
+      font-weight:600;  
+      font-size:14px;  
+      transition: .2s ease;  
+      cursor:pointer;  
+    }  
+    .btn:hover{ transform: translateY(-1px); border-color: rgba(216,184,106,.35); }  
+    .btn.primary{  
+      background: linear-gradient(180deg, rgba(216,184,106,.26), rgba(216,184,106,.10));  
+      border-color: rgba(216,184,106,.40);  
+      color: rgba(247,247,242,.96);  
+    }  
+    .btn.primary:hover{ box-shadow: 0 18px 45px rgba(216,184,106,.12); }  
+  
+    .burger{  
+      display:none;  
+      width:44px; height:44px; border-radius:14px;  
+      border:1px solid rgba(255,255,255,.10);  
+      background: rgba(255,255,255,.04);  
+      color:var(--text);  
+    }  
+    .burger svg{ width:20px; height:20px; }  
+  
+    /* Mobile menu */  
+    .mobileMenu{  
+      display:none;  
+      border-top:1px solid rgba(255,255,255,.06);  
+      padding: 10px 0 18px;  
+    }  
+    .mobileMenu a{  
+      display:block;  
+      padding:12px 12px;  
+      border-radius:14px;  
+      color: rgba(247,247,242,.92);  
+    }  
+    .mobileMenu a:hover{ background: rgba(216,184,106,.10); }  
+  
+    /* Hero */  
+    .hero{  
+      position:relative;  
+      padding: 54px 0 18px;  
+    }  
+    .gridHero{  
+      display:grid;  
+      grid-template-columns: 1.1fr .9fr;  
+      gap: 26px;  
+      align-items: stretch;  
+    }  
+    .kicker{  
+      display:inline-flex; align-items:center; gap:10px;  
+      padding:8px 12px;  
+      border:1px solid rgba(216,184,106,.28);  
+      background: rgba(216,184,106,.08);  
+      border-radius: 999px;  
+      font-size: 12px;  
+      color: rgba(247,247,242,.88);  
+      text-transform: uppercase;  
+      letter-spacing: 1px;  
+    }  
+    h1{  
+      margin: 16px 0 12px;  
+      font-family:"Cormorant Garamond", serif;  
+      font-size: clamp(40px, 4.8vw, 64px);  
+      line-height: 0.98;  
+      letter-spacing: .4px;  
+    }  
+    .lead{  
+      margin:0 0 22px;  
+      color: rgba(247,247,242,.80);  
+      font-size: 16px;  
+      line-height: 1.7;  
+      max-width: 54ch;  
+    }  
+    .heroActions{  
+      display:flex; gap:12px; flex-wrap:wrap;  
+      margin-bottom: 18px;  
+    }  
+    .heroStats{  
+      display:flex; gap:14px; flex-wrap:wrap;  
+      margin-top: 18px;  
+    }  
+    .stat{  
+      border:1px solid rgba(255,255,255,.08);  
+      background: rgba(255,255,255,.03);  
+      border-radius: 16px;  
+      padding: 12px 14px;  
+      min-width: 170px;  
+    }  
+    .stat strong{  
+      display:block;  
+      font-size: 16px;  
+      color: rgba(247,247,242,.96);  
+    }  
+    .stat span{  
+      display:block;  
+      margin-top: 4px;  
+      font-size: 12px;  
+      color: var(--muted);  
+      letter-spacing:.3px;  
+    }  
+  
+    /* Showcase panel */  
+    .showcase{  
+      border-radius: var(--radius2);  
+      background:  
+        radial-gradient(420px 320px at 30% 20%, rgba(216,184,106,.16), transparent 60%),  
+        radial-gradient(520px 380px at 75% 65%, rgba(216,184,106,.10), transparent 62%),  
+        linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));  
+      border: 1px solid rgba(255,255,255,.10);  
+      box-shadow: var(--shadow);  
+      overflow:hidden;  
+      position:relative;  
+      min-height: 520px;  
+    }  
+    .shine{  
+      position:absolute; inset:-30% -40%;  
+      background: linear-gradient(90deg, transparent 35%, rgba(216,184,106,.18) 50%, transparent 65%);  
+      transform: rotate(18deg);  
+      opacity: .35;  
+      filter: blur(0px);  
+      animation: shine 7.2s linear infinite;  
+    }  
+    @keyframes shine{  
+      0%{ transform: translateX(-30%) rotate(18deg); }  
+      100%{ transform: translateX(30%) rotate(18deg); }  
+    }  
+  
+    .carousel{  
+      position:relative;  
+      height:100%;  
+      padding: 18px;  
+      display:flex; flex-direction:column;  
+      gap: 14px;  
+    }  
+    .carouselTop{  
+      display:flex; align-items:flex-start; justify-content:space-between;  
+      gap: 12px;  
+    }  
+    .chip{  
+      display:inline-flex; align-items:center; gap:10px;  
+      padding: 8px 10px;  
+      border-radius: 999px;  
+      border: 1px solid rgba(216,184,106,.28);  
+      background: rgba(7,19,15,.35);  
+      color: rgba(247,247,242,.86);  
+      font-size: 12px;  
+      letter-spacing:.7px;  
+      text-transform: uppercase;  
+    }  
+    .carouselControls{  
+      display:flex; gap:8px;  
+    }  
+    .iconBtn{  
+      width:42px; height:42px;  
+      border-radius: 14px;  
+      border:1px solid rgba(255,255,255,.10);  
+      background: rgba(255,255,255,.04);  
+      color:var(--text);  
+      cursor:pointer;  
+      display:grid; place-items:center;  
+      transition:.2s ease;  
+    }  
+    .iconBtn:hover{ transform: translateY(-1px); border-color: rgba(216,184,106,.35); }  
+    .iconBtn svg{ width:18px; height:18px; }  
+  
+    .slide{  
+      flex: 1;  
+      border-radius: 22px;  
+      overflow:hidden;  
+      position:relative;  
+      border:1px solid rgba(255,255,255,.08);  
+      background: linear-gradient(180deg, rgba(0,0,0,.20), rgba(0,0,0,.55));  
+      display:grid;  
+      place-items: center;  
+    }  
+    .slide img{  
+      width:100%;  
+      height:100%;  
+      object-fit: cover;  
+      filter: contrast(1.05) saturate(1.05);  
+      transform: scale(1.02);  
+    }  
+    .overlay{  
+      position:absolute;  
+      inset:0;  
+      background:  
+        radial-gradient(700px 420px at 20% 20%, rgba(216,184,106,.18), transparent 55%),  
+        linear-gradient(180deg, rgba(0,0,0,.15), rgba(0,0,0,.65));  
+      pointer-events:none;  
+    }  
+    .slideInfo{  
+      position:absolute;  
+      left:18px; right:18px; bottom:18px;  
+      display:flex; justify-content:space-between; align-items:flex-end; gap:10px;  
+    }  
+    .slideInfo .txt strong{  
+      font-family:"Cormorant Garamond", serif;  
+      font-size: 26px;  
+      display:block;  
+      letter-spacing:.4px;  
+    }  
+    .slideInfo .txt span{  
+      display:block;  
+      margin-top: 4px;  
+      color: rgba(247,247,242,.78);  
+      font-size: 13px;  
+      line-height:1.4;  
+      max-width: 40ch;  
+    }  
+    .pillPrice{  
+      padding:10px 12px;  
+      border-radius: 999px;  
+      border:1px solid rgba(216,184,106,.40);  
+      background: rgba(216,184,106,.12);  
+      color: rgba(247,247,242,.95);  
+      font-weight: 700;  
+      letter-spacing:.3px;  
+      font-size: 13px;  
+      white-space:nowrap;  
+    }  
+    .dots{  
+      display:flex; gap:8px; align-items:center;  
+      justify-content:center;  
+      padding: 4px 0 10px;  
+    }  
+    .dot2{  
+      width:8px; height:8px; border-radius:99px;  
+      background: rgba(247,247,242,.25);  
+      border:1px solid rgba(255,255,255,.10);  
+      cursor:pointer;  
+    }  
+    .dot2.active{  
+      background: var(--gold);  
+      border-color: rgba(216,184,106,.55);  
+      box-shadow: 0 0 0 6px rgba(216,184,106,.12);  
+    }  
+  
+    /* Sections */  
+    section{ padding: 54px 0; }  
+    .sectionHead{  
+      display:flex; align-items:flex-end; justify-content:space-between;  
+      gap: 16px;  
+      margin-bottom: 18px;  
+    }  
+    .sectionHead h2{  
+      margin:0;  
+      font-family:"Cormorant Garamond", serif;  
+      font-size: 38px;  
+      letter-spacing:.3px;  
+    }  
+    .sectionHead p{  
+      margin:0;  
+      color: var(--muted);  
+      max-width: 58ch;  
+      line-height:1.6;  
+      font-size: 14px;  
+    }  
+    .divider{  
+      height:1px; background: rgba(255,255,255,.06);  
+      position:relative;  
+    }  
+    .divider:after{  
+      content:"";  
+      position:absolute;  
+      left:0; top:-1px;  
+      width: 180px; height:3px;  
+      background: linear-gradient(90deg, rgba(216,184,106,.55), transparent);  
+      filter: blur(.2px);  
+    }  
+  
+    /* Cards grid */  
+    .grid3{  
+      display:grid;  
+      grid-template-columns: repeat(3, 1fr);  
+      gap: 14px;  
+      margin-top: 18px;  
+    }  
+    .card{  
+      border-radius: var(--radius);  
+      background: linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.02));  
+      border:1px solid rgba(255,255,255,.09);  
+      padding: 18px;  
+      box-shadow: 0 16px 40px rgba(0,0,0,.25);  
+      position:relative;  
+      overflow:hidden;  
+    }  
+    .card:before{  
+      content:"";  
+      position:absolute;  
+      inset:-40% -40%;  
+      background: radial-gradient(260px 220px at 30% 30%, rgba(216,184,106,.10), transparent 60%);  
+      transform: rotate(-10deg);  
+      pointer-events:none;  
+    }  
+    .card h3{  
+      margin: 0 0 8px;  
+      font-size: 16px;  
+      letter-spacing:.2px;  
+    }  
+    .card p{  
+      margin:0;  
+      color: var(--muted);  
+      font-size: 13px;  
+      line-height:1.7;  
+    }  
+    .icon{  
+      width:40px; height:40px;  
+      border-radius: 14px;  
+      display:grid; place-items:center;  
+      border:1px solid rgba(216,184,106,.35);  
+      background: rgba(216,184,106,.10);  
+      margin-bottom: 10px;  
+    }  
+    .icon svg{ width:18px; height:18px; opacity:.95; }  
+  
+    /* Product table-like */  
+    .grid2{  
+      display:grid;  
+      grid-template-columns: 1fr 1fr;  
+      gap: 14px;  
+      margin-top: 18px;  
+    }  
+    .listCard{  
+      border-radius: var(--radius);  
+      border:1px solid rgba(255,255,255,.10);  
+      background: rgba(255,255,255,.03);  
+      padding: 16px;  
+      display:flex; gap:14px;  
+      align-items:flex-start;  
+    }  
+    .badge{  
+      padding:6px 10px;  
+      border-radius: 999px;  
+      border:1px solid rgba(216,184,106,.35);  
+      background: rgba(216,184,106,.10);  
+      font-size: 12px;  
+      font-weight:700;  
+      letter-spacing:.3px;  
+      white-space:nowrap;  
+    }  
+    .listCard h4{  
+      margin:0 0 6px;  
+      font-family:"Cormorant Garamond", serif;  
+      font-size: 22px;  
+      letter-spacing:.2px;  
+    }  
+    .listCard p{  
+      margin:0;  
+      color: var(--muted);  
+      font-size: 13px;  
+      line-height:1.6;  
+    }  
+  
+    /* CTA */  
+    .cta{  
+      border-radius: 28px;  
+      border: 1px solid rgba(216,184,106,.28);  
+      background:  
+        radial-gradient(780px 520px at 15% 20%, rgba(216,184,106,.18), transparent 55%),  
+        radial-gradient(780px 520px at 85% 80%, rgba(216,184,106,.12), transparent 58%),  
+        linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));  
+      padding: 26px;  
+      box-shadow: var(--shadow);  
+      display:flex;  
+      align-items:center;  
+      justify-content:space-between;  
+      gap: 16px;  
+      overflow:hidden;  
+      position:relative;  
+    }  
+    .cta h3{  
+      margin:0 0 6px;  
+      font-family:"Cormorant Garamond", serif;  
+      font-size: 34px;  
+    }  
+    .cta p{ margin:0; color: var(--muted); line-height:1.6; }  
+    .cta .btn{ padding: 13px 16px; }  
+  
+    /* Form */  
+    form{  
+      display:grid;  
+      grid-template-columns: 1fr 1fr;  
+      gap: 12px;  
+      margin-top: 16px;  
+    }  
+    .field{  
+      display:flex; flex-direction:column; gap:8px;  
+    }  
+    .field.full{ grid-column: 1 / -1; }  
+    label{ font-size:12px; color: rgba(247,247,242,.82); letter-spacing:.3px; }  
+    input, textarea, select{  
+      width:100%;  
+      padding: 12px 12px;  
+      border-radius: 14px;  
+      border:1px solid rgba(255,255,255,.12);  
+      background: rgba(0,0,0,.22);  
+      color: rgba(247,247,242,.92);  
+      outline:none;  
+    }  
+    input:focus, textarea:focus, select:focus{  
+      border-color: rgba(216,184,106,.45);  
+      box-shadow: 0 0 0 6px rgba(216,184,106,.10);  
+    }  
+    textarea{ min-height: 110px; resize: vertical; }  
+    .formActions{  
+      grid-column: 1 / -1;  
+      display:flex; gap:10px; align-items:center; flex-wrap:wrap;  
+      margin-top: 4px;  
+    }  
+    .smallNote{  
+      font-size: 12px;  
+      color: rgba(247,247,242,.70);  
+      line-height:1.5;  
+    }  
+  
+    /* Footer */  
+    footer{  
+      padding: 40px 0;  
+      border-top: 1px solid rgba(255,255,255,.06);  
+      color: rgba(247,247,242,.72);  
+      font-size: 13px;  
+    }  
+    .foot{  
+      display:flex; justify-content:space-between; gap: 14px; flex-wrap:wrap;  
+    }  
+    .foot a{ color: rgba(247,247,242,.72); }  
+    .foot a:hover{ color: rgba(247,247,242,.92); }  
+  
+    /* Responsive */  
+    @media (max-width: 980px){  
+      .gridHero{ grid-template-columns: 1fr; }  
+      .showcase{ min-height: 480px; }  
+      .grid3{ grid-template-columns: 1fr; }  
+      .grid2{ grid-template-columns: 1fr; }  
+      form{ grid-template-columns: 1fr; }  
+      .links{ display:none; }  
+      .burger{ display:grid; place-items:center; }  
+      .mobileMenu.open{ display:block; }  
+    }  
+  </style>  
+</head>  
+  
+<body>  
+  <div class="topbar">  
+    <div class="container inner">  
+      <span class="dot"></span>  
+      <span><strong>Distribución B2B</strong> para relojerías · stock selecto · márgenes sanos · entrega rápida</span>  
+    </div>  
+  </div>  
+  
+  <header>  
+    <div class="container">  
+      <div class="nav">  
+        <a class="brand" href="#inicio" aria-label="Inicio">  
+          <div class="mark" aria-hidden="true">  
+            <!-- Clover-ish minimal mark -->  
+            <svg viewBox="0 0 24 24" fill="none">  
+              <path d="M12 4.5c1.6-2 5.2-.9 5 1.8-.2 2.2-2.6 3.1-5 2.2-2.4.9-4.8 0-5-2.2-.2-2.7 3.4-3.8 5-1.8Z" stroke="rgba(247,247,242,.92)" stroke-width="1.2" />  
+              <path d="M12 19.5c-1.6 2-5.2.9-5-1.8.2-2.2 2.6-3.1 5-2.2 2.4-.9 4.8 0 5 2.2.2 2.7-3.4 3.8-5 1.8Z" stroke="rgba(247,247,242,.92)" stroke-width="1.2" />  
+              <path d="M4.5 12c-2-1.6-.9-5.2 1.8-5 2.2.2 3.1 2.6 2.2 5 .9 2.4 0 4.8-2.2 5-2.7.2-3.8-3.4-1.8-5Z" stroke="rgba(247,247,242,.92)" stroke-width="1.2" />  
+              <path d="M19.5 12c2 1.6.9 5.2-1.8 5-2.2-.2-3.1-2.6-2.2-5-.9-2.4 0-4.8 2.2-5 2.7-.2 3.8 3.4 1.8 5Z" stroke="rgba(247,247,242,.92)" stroke-width="1.2" />  
+              <path d="M12 12v7" stroke="rgba(216,184,106,.85)" stroke-width="1.4" stroke-linecap="round"/>  
+            </svg>  
+          </div>  
+          <div class="name">  
+            <strong>Verde & Oro</strong>  
+            <span>Watches · Distribución</span>  
+          </div>  
+        </a>  
+  
+        <nav class="links" aria-label="Navegación">  
+          <a href="#coleccion">Colección</a>  
+          <a href="#como">Cómo trabajamos</a>  
+          <a href="#ventajas">Ventajas</a>  
+          <a href="#faq">FAQ</a>  
+          <a href="#contacto">Contacto</a>  
+        </nav>  
+  
+        <div class="actions">  
+          <a class="btn" href="#contacto">Catálogo</a>  
+          <a class="btn primary" href="#contacto">Pedir acceso B2B</a>  
+          <button class="burger" id="burger" aria-label="Abrir menú">  
+            <svg viewBox="0 0 24 24" fill="none">  
+              <path d="M5 7h14M5 12h14M5 17h14" stroke="rgba(247,247,242,.9)" stroke-width="1.6" stroke-linecap="round"/>  
+            </svg>  
+          </button>  
+        </div>  
+      </div>  
+  
+      <div class="mobileMenu" id="mobileMenu">  
+        <a href="#coleccion">Colección</a>  
+        <a href="#como">Cómo trabajamos</a>  
+        <a href="#ventajas">Ventajas</a>  
+        <a href="#faq">FAQ</a>  
+        <a href="#contacto">Contacto</a>  
+      </div>  
+    </div>  
+  </header>  
+  
+  <main id="inicio">  
+    <section class="hero">  
+      <div class="container">  
+        <div class="gridHero">  
+          <div>  
+            <div class="kicker">  
+              <span class="dot"></span>  
+              <span>Elegancia que rota en tu escaparate</span>  
+            </div>  
+  
+            <h1>Distribución de relojes premium para relojerías que quieren vender.</h1>  
+            <p class="lead">  
+              Te damos <strong>stock selecto</strong>, condiciones claras y reposición rápida.  
+              Tú pones el escaparate. Nosotros ponemos el producto y el margen.  
+            </p>  
+  
+            <div class="heroActions">  
+              <a class="btn primary" href="#contacto">Solicitar catálogo + precios</a>  
+              <a class="btn" href="#como">Ver cómo funciona</a>  
+              <a class="btn" href="#coleccion">Ver colección</a>  
+            </div>  
+  
+            <div class="heroStats">  
+              <div class="stat">  
+                <strong>Compra al por mayor</strong>  
+                <span>Packs y lotes por rotación</span>  
+              </div>  
+              <div class="stat">  
+                <strong>Entrega 24–72h*</strong>  
+                <span>*según disponibilidad y zona</span>  
+              </div>  
+              <div class="stat">  
+                <strong>Soporte B2B</strong>  
+                <span>Reposición y propuestas de mix</span>  
+              </div>  
+            </div>  
+          </div>  
+  
+          <aside class="showcase" aria-label="Galería destacada">  
+            <div class="shine" aria-hidden="true"></div>  
+  
+            <div class="carousel">  
+              <div class="carouselTop">  
+                <div class="chip">Destacados · edición semana</div>  
+                <div class="carouselControls">  
+                  <button class="iconBtn" id="prev" aria-label="Anterior">  
+                    <svg viewBox="0 0 24 24" fill="none">  
+                      <path d="M14 6l-6 6 6 6" stroke="rgba(247,247,242,.9)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>  
+                    </svg>  
+                  </button>  
+                  <button class="iconBtn" id="next" aria-label="Siguiente">  
+                    <svg viewBox="0 0 24 24" fill="none">  
+                      <path d="M10 6l6 6-6 6" stroke="rgba(247,247,242,.9)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>  
+                    </svg>  
+                  </button>  
+                </div>  
+              </div>  
+  
+              <div class="slide" id="slide">  
+                <img id="slideImg" alt="Reloj premium destacado" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1600&q=80">  
+                <div class="overlay"></div>  
+                <div class="slideInfo">  
+                  <div class="txt">  
+                    <strong id="slideTitle">Cronógrafos de vitrina</strong>  
+                    <span id="slideDesc">Piezas que se venden por presencia: acero, esfera limpia, detalles dorados.</span>  
+                  </div>  
+                  <div class="pillPrice" id="slidePrice">Desde 1.9xx € PVP</div>  
+                </div>  
+              </div>  
+  
+              <div class="dots" id="dots" aria-label="Indicadores"></div>  
+            </div>  
+          </aside>  
+        </div>  
+      </div>  
+    </section>  
+  
+    <div class="container"><div class="divider"></div></div>  
+  
+    <section id="coleccion">  
+      <div class="container">  
+        <div class="sectionHead">  
+          <div>  
+            <h2>Colección pensada para rotación</h2>  
+            <p>No es “meter relojes”. Es meter <strong>los correctos</strong> para tu perfil de clientes. Te proponemos mixes por ticket medio y estilo.</p>  
+          </div>  
+        </div>  
+  
+        <div class="grid2">  
+          <div class="listCard">  
+            <div class="badge">Mix 01</div>  
+            <div>  
+              <h4>Elegancia diaria</h4>  
+              <p>Modelos versátiles para venta constante. Perfectos para escaparate y mostrador, con margen estable.</p>  
+            </div>  
+          </div>  
+  
+          <div class="listCard">  
+            <div class="badge">Mix 02</div>  
+            <div>  
+              <h4>Deportivo premium</h4>  
+              <p>Cronógrafos y líneas racing. Alta conversión cuando el cliente quiere “un reloj con presencia”.</p>  
+            </div>  
+          </div>  
+  
+          <div class="listCard">  
+            <div class="badge">Mix 03</div>  
+            <div>  
+              <h4>Edición especial</h4>  
+              <p>Piezas limitadas o poco vistas. Menos volumen, más margen. Ideal para diferenciarte.</p>  
+            </div>  
+          </div>  
+  
+          <div class="listCard">  
+            <div class="badge">Mix 04</div>  
+            <div>  
+              <h4>Entrada con clase</h4>  
+              <p>Producto “primer premium”: eleva percepción sin disparar el ticket. Se mueve rápido.</p>  
+            </div>  
+          </div>  
+        </div>  
+      </div>  
+    </section>  
+  
+    <section id="como">  
+      <div class="container">  
+        <div class="sectionHead">  
+          <div>  
+            <h2>Cómo trabajamos (sin humo)</h2>  
+            <p>Proceso simple: tú nos dices tu tienda y objetivo, y te damos propuesta de stock + condiciones.</p>  
+          </div>  
+        </div>  
+  
+        <div class="grid3">  
+          <div class="card">  
+            <div class="icon" aria-hidden="true">  
+              <svg viewBox="0 0 24 24" fill="none">  
+                <path d="M7 7h10v10H7z" stroke="rgba(247,247,242,.9)" stroke-width="1.6"/>  
+                <path d="M5 9V5h4" stroke="rgba(216,184,106,.9)" stroke-width="1.6" stroke-linecap="round"/>  
+                <path d="M19 15v4h-4" stroke="rgba(216,184,106,.9)" stroke-width="1.6" stroke-linecap="round"/>  
+              </svg>  
+            </div>  
+            <h3>1) Perfil de la relojería</h3>  
+            <p>Ticket medio, tipo de cliente, estilos que más salen y marcas que ya trabajas.</p>  
+          </div>  
+  
+          <div class="card">  
+            <div class="icon" aria-hidden="true">  
+              <svg viewBox="0 0 24 24" fill="none">  
+                <path d="M7 12h10" stroke="rgba(247,247,242,.9)" stroke-width="1.6" stroke-linecap="round"/>  
+                <path d="M12 7v10" stroke="rgba(216,184,106,.9)" stroke-width="1.6" stroke-linecap="round"/>  
+                <path d="M5 6.5c2.3 0 3.6 1 4.2 2.1" stroke="rgba(247,247,242,.65)" stroke-width="1.2" stroke-linecap="round"/>  
+                <path d="M19 17.5c-2.3 0-3.6-1-4.2-2.1" stroke="rgba(247,247,242,.65)" stroke-width="1.2" stroke-linecap="round"/>  
+              </svg>  
+            </div>  
+            <h3>2) Propuesta de mix + precio</h3>  
+            <p>Lotes por rotación: equilibrio entre “ventas seguras” y “piezas de escaparate”.</p>  
+          </div>  
+  
+          <div class="card">  
+            <div class="icon" aria-hidden="true">  
+              <svg viewBox="0 0 24 24" fill="none">  
+                <path d="M7 8h10l1 4-6 6-6-6 1-4Z" stroke="rgba(247,247,242,.9)" stroke-width="1.6" stroke-linejoin="round"/>  
+                <path d="M9 8V6a3 3 0 0 1 6 0v2" stroke="rgba(216,184,106,.9)" stroke-width="1.6" stroke-linecap="round"/>  
+              </svg>  
+            </div>  
+            <h3>3) Envío + reposición</h3>  
+            <p>Entregas rápidas y opción de reposición. Lo que no rota, se ajusta. Esto va de vender.</p>  
+          </div>  
+        </div>  
+  
+        <div style="margin-top:18px" class="cta">  
+          <div>  
+            <h3>¿Quieres que tu escaparate parezca “nivel arriba” esta semana?</h3>  
+            <p>Solicita catálogo B2B y te preparo un mix según tu tipo de tienda. Sin compromiso.</p>  
+          </div>  
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">  
+            <a class="btn primary" href="#contacto">Pedir catálogo</a>  
+            <a class="btn" href="#contacto">Hablar por WhatsApp</a>  
+          </div>  
+        </div>  
+      </div>  
+    </section>  
+  
+    <section id="ventajas">  
+      <div class="container">  
+        <div class="sectionHead">  
+          <div>  
+            <h2>Ventajas para relojerías</h2>  
+            <p>Esto está diseñado para un objetivo muy concreto: <strong>más ventas con mejor percepción</strong>.</p>  
+          </div>  
+        </div>  
+  
+        <div class="grid3">  
+          <div class="card">  
+            <h3>Selección curada</h3>  
+            <p>Menos catálogo infinito, más acierto. Piezas con presencia, acabados y narrativa.</p>  
+          </div>  
+          <div class="card">  
+            <h3>Condiciones claras</h3>  
+            <p>Precios B2B, lotes definidos y comunicación directa. Sin sorpresas raras.</p>  
+          </div>  
+          <div class="card">  
+            <h3>Rotación inteligente</h3>  
+            <p>Mix por ticket y cliente. Tu stock no se queda “bonito” — se vende.</p>  
+          </div>  
+        </div>  
+      </div>  
+    </section>  
+  
+    <section id="faq">  
+      <div class="container">  
+        <div class="sectionHead">  
+          <div>  
+            <h2>FAQ</h2>  
+            <p>Lo que te van a preguntar (y lo que te conviene tener claro).</p>  
+          </div>  
+        </div>  
+  
+        <div class="grid2">  
+          <div class="card">  
+            <h3>¿Vendéis solo a relojerías?</h3>  
+            <p>Sí. Esto es B2B. Si no tienes tienda o actividad, no tiene sentido perder el tiempo ninguno.</p>  
+          </div>  
+          <div class="card">  
+            <h3>¿Cuál es el pedido mínimo?</h3>  
+            <p>Lo definimos por mix (packs). Así aseguramos margen y rotación. Luego lo ajustamos contigo.</p>  
+          </div>  
+          <div class="card">  
+            <h3>¿Cómo garantizáis calidad?</h3>  
+            <p>Trabajamos con stock verificado y control de estado. Si hay incidencia, se gestiona rápido.</p>  
+          </div>  
+          <div class="card">  
+            <h3>¿Se puede pedir reposición?</h3>  
+            <p>Sí. La idea es construir continuidad, no “un pedido suelto”. Si vendes, reponemos.</p>  
+          </div>  
+        </div>  
+      </div>  
+    </section>  
+  
+    <section id="contacto">  
+      <div class="container">  
+        <div class="sectionHead">  
+          <div>  
+            <h2>Solicitar acceso B2B</h2>  
+            <p>Rellena esto y te respondo con catálogo + propuesta de mix. Si lo haces serio, yo también.</p>  
+          </div>  
+        </div>  
+  
+        <div class="card">  
+          <form onsubmit="event.preventDefault(); fakeSubmit();">  
+            <div class="field">  
+              <label>Nombre y apellidos</label>  
+              <input required placeholder="Ej: Alejandro Gallego" />  
+            </div>  
+            <div class="field">  
+              <label>Relojería / Empresa</label>  
+              <input required placeholder="Ej: Joyería X" />  
+            </div>  
+            <div class="field">  
+              <label>Ciudad</label>  
+              <input required placeholder="Ej: Madrid" />  
+            </div>  
+            <div class="field">  
+              <label>Teléfono / WhatsApp</label>  
+              <input required placeholder="Ej: +34 600 000 000" />  
+            </div>  
+            <div class="field">  
+              <label>Ticket medio de tus clientes</label>  
+              <select>  
+                <option>300€ – 800€</option>  
+                <option>800€ – 2.000€</option>  
+                <option>2.000€ – 5.000€</option>  
+                <option>5.000€+</option>  
+              </select>  
+            </div>  
+            <div class="field">  
+              <label>Qué buscas ahora</label>  
+              <select>  
+                <option>Mix equilibrado (rotación + presencia)</option>  
+                <option>Solo piezas de escaparate (premium)</option>  
+                <option>Entrada premium (más volumen)</option>  
+                <option>No lo tengo claro</option>  
+              </select>  
+            </div>  
+  
+            <div class="field full">  
+              <label>Notas (marcas, estilos, objetivo)</label>  
+              <textarea placeholder="Ej: Quiero cronógrafos deportivos y algo elegante para bodas. Objetivo: subir percepción y rotar." ></textarea>  
+            </div>  
+  
+            <div class="formActions">  
+              <button class="btn primary" type="submit">Enviar solicitud</button>  
+              <a class="btn" href="#" onclick="openWhatsApp()">Hablar por WhatsApp</a>  
+              <span class="smallNote" id="formMsg">Respuesta habitual: 24–48h laborables.</span>  
+            </div>  
+          </form>  
+        </div>  
+      </div>  
+    </section>  
+  </main>  
+  
+  <footer>  
+    <div class="container">  
+      <div class="foot">  
+        <div>  
+          <div style="display:flex; align-items:center; gap:10px;">  
+            <span class="dot"></span>  
+            <strong style="color:rgba(247,247,242,.92);">Verde & Oro Watches</strong>  
+          </div>  
+          <div style="margin-top:8px; max-width:68ch;">  
+            Distribución B2B de relojes premium. Stock selecto, condiciones claras y enfoque en rotación.  
+          </div>  
+        </div>  
+  
+        <div style="display:flex; gap:14px; flex-wrap:wrap;">  
+          <a href="#coleccion">Colección</a>  
+          <a href="#como">Cómo trabajamos</a>  
+          <a href="#faq">FAQ</a>  
+          <a href="#contacto">Contacto</a>  
+        </div>  
+      </div>  
+  
+      <div style="margin-top:18px; color:rgba(247,247,242,.55);">  
+        © <span id="year"></span> Verde & Oro Watches · Todos los derechos reservados  
+      </div>  
+    </div>  
+  </footer>  
+  
+  <script>  
+    // Mobile menu  
+    const burger = document.getElementById('burger');  
+    const mobileMenu = document.getElementById('mobileMenu');  
+    burger?.addEventListener('click', () => mobileMenu.classList.toggle('open'));  
+    mobileMenu?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));  
+  
+    // Carousel data (cambia imágenes y textos cuando quieras)  
+    const slides = [  
+      {  
+        title: "Cronógrafos de vitrina",  
+        desc: "Piezas que se venden por presencia: acero, esfera limpia, detalles dorados.",  
+        price: "Desde 1.9xx € PVP",  
+        img: "[https://images.unsplash.com/photo-1511370235399-1802cae1d32f?auto=format&fit=crop&w=1600&q=80](https://images.unsplash.com/photo-1511370235399-1802cae1d32f?auto=format&fit=crop&w=1600&q=80)"  
+      },  
+      {  
+        title: "Elegancia diaria",  
+        desc: "Minimalismo premium para rotación constante. Perfecto para regalo y uso diario.",  
+        price: "Desde 9xx € PVP",  
+        img: "[https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=1600&q=80](https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=1600&q=80)"  
+      },  
+      {  
+        title: "Deportivo premium",  
+        desc: "Diseño racing y presencia fuerte. Cuando el cliente quiere 'algo serio'.",  
+        price: "Desde 1.4xx € PVP",  
+        img: "[https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=1600&q=80](https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=1600&q=80)"  
+      }  
+    ];  
+  
+    const slideImg = document.getElementById('slideImg');  
+    const slideTitle = document.getElementById('slideTitle');  
+    const slideDesc = document.getElementById('slideDesc');  
+    const slidePrice = document.getElementById('slidePrice');  
+    const dotsWrap = document.getElementById('dots');  
+    let idx = 0;  
+    let timer;  
+  
+    function renderDots(){  
+      dotsWrap.innerHTML = "";  
+      slides.forEach((_, i) => {  
+        const d = document.createElement('button');  
+        d.className = "dot2" + (i === idx ? " active" : "");  
+        d.setAttribute('aria-label', `Ir a slide ${i+1}`);  
+        d.addEventListener('click', () => { idx = i; render(); restart(); });  
+        dotsWrap.appendChild(d);  
+      });  
+    }  
+  
+    function render(){  
+      const s = slides[idx];  
+      slideImg.src = s.img;  
+      slideTitle.textContent = s.title;  
+      slideDesc.textContent = s.desc;  
+      slidePrice.textContent = s.price;  
+      renderDots();  
+    }  
+  
+    function next(){  
+      idx = (idx + 1) % slides.length;  
+      render();  
+    }  
+    function prev(){  
+      idx = (idx - 1 + slides.length) % slides.length;  
+      render();  
+    }  
+  
+    function restart(){  
+      clearInterval(timer);  
+      timer = setInterval(next, 5200);  
+    }  
+  
+    document.getElementById('next')?.addEventListener('click', () => { next(); restart(); });  
+    document.getElementById('prev')?.addEventListener('click', () => { prev(); restart(); });  
+  
+    // Fake form submit  
+    function fakeSubmit(){  
+      const msg = document.getElementById('formMsg');  
+      msg.textContent = "Recibido. Te responderé con catálogo + propuesta de mix (24–48h laborables).";  
+      msg.style.color = "rgba(216,184,106,.95)";  
+    }  
+  
+    // WhatsApp placeholder (cambia el número)  
+    function openWhatsApp(){  
+      const phone = "34600000000"; // <-- cambia a tu número con prefijo (sin +)  
+      const text = encodeURIComponent("Hola, quiero el catálogo B2B y una propuesta de mix para mi relojería. Ciudad: ____ / Ticket medio: ____");  
+      window.open(`https://wa.me/${phone}?text=${text}`, "_blank");  
+    }  
+  
+    // Init  
+    render();  
+    restart();  
+    document.getElementById('year').textContent = new Date().getFullYear();  
+  </script>  
+</body>  
+</html>  
